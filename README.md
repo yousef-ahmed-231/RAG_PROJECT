@@ -41,3 +41,10 @@ cp .env.example .env
 ```
 
 Set your environment variables in the `.env` file, such as `OPENAI_API_KEY`.
+
+## run the fast apiserver 
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+``` 
+## you will find the post man collection inside assets folder
+/assets/mini-rag-app.postman_collection.json
